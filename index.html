@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1745c8">
+  <meta name="description" content="Portofolio Mutia Azahra, mahasiswa Bisnis Digital yang tertarik pada digital marketing dan analisis data.">
+  <title>Mutia's CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --blue: #1745c8;
+      --blue-deep: #10369f;
+      --pink: #f45b9a;
+      --yellow: #ffd75e;
+      --ink: #171a24;
+      --muted: #656b79;
+      --paper: #f8f9ff;
+      --surface: #fff;
+      --line: #e4e7f0;
+      --font-body: "DM Sans", sans-serif;
+      --font-display: "Space Grotesk", sans-serif;
+      --page-width: 1160px;
+    }
+    [data-theme="dark"] { color-scheme: dark; --ink: #f5f6fb; --muted: #b6bdcc; --paper: #101523; --surface: #192133; --line: #30394c; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); line-height: 1.65; transition: background-color .25s ease, color .25s ease; }
+    a { color: inherit; }
+    button { font: inherit; }
+    :focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+    .wrap { width: min(var(--page-width), calc(100% - 40px)); margin-inline: auto; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .skip-link { position: absolute; z-index: 20; top: 8px; left: 8px; padding: 9px 14px; transform: translateY(-150%); background: var(--surface); color: var(--ink); border-radius: 6px; }
+    .skip-link:focus { transform: translateY(0); }
+
+    /* Navigasi */
+    .site-header { position: sticky; z-index: 10; top: 0; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(14px); }
+    .nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: inline-flex; gap: 9px; align-items: center; text-decoration: none; font: 700 1rem var(--font-display); }
+    .brand-mark { display: grid; width: 30px; aspect-ratio: 1; place-items: center; border-radius: 50%; color: #fff; background: var(--blue); }
+    .nav-links { display: flex; align-items: center; gap: clamp(12px, 2.2vw, 28px); }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: .87rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--blue); }
+    .theme-toggle { width: 40px; height: 40px; flex: 0 0 40px; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink); cursor: pointer; font-size: 1.1rem; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; min-height: 600px; display: grid; align-items: center; background: var(--blue); color: #fff; }
+    .hero::before { content: ""; position: absolute; inset: 0; opacity: .14; background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 20px 20px; mask-image: linear-gradient(90deg, transparent, #000 65%); }
+    .hero-inner { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 40px; padding-block: 72px; }
+    .hero-copy { max-width: 650px; }
+    .eyebrow { margin: 0 0 14px; color: var(--yellow); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .hero h1 { margin: 0; font: 700 clamp(3.2rem, 7vw, 6.5rem)/.98 var(--font-display); letter-spacing: 0; }
+    .hero h1 span { color: var(--yellow); }
+    .hero-tagline { min-height: 3.4em; max-width: 590px; margin: 22px 0 0; font-size: clamp(1.05rem, 2vw, 1.3rem); color: #e8edff; }
+    .typing-cursor { display: inline-block; width: 2px; height: 1em; margin-left: 3px; vertical-align: -.12em; background: var(--pink); animation: blink .8s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .hero-chip { padding: 6px 12px; border: 1px solid #ffffff55; border-radius: 999px; color: #fff; font-size: .83rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 8px; padding: 10px 17px; border: 1px solid transparent; border-radius: 5px; text-decoration: none; font-weight: 700; transition: transform .18s ease, background .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-light { background: #fff; color: var(--blue-deep); }
+    .button-ghost { border-color: #ffffff9c; color: #fff; }
+    .portrait-wrap { position: relative; justify-self: center; width: min(100%, 360px); aspect-ratio: 1; }
+    .portrait { position: relative; z-index: 1; display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 27%; background: #0e318c; }
+    .portrait-fallback { position: absolute; z-index: 2; inset: 0; display: none; place-items: center; border-radius: 50%; background: var(--blue-deep); color: var(--yellow); font: 700 5rem var(--font-display); }
+
+    /* Section umum */
+    .section { padding-block: 92px; }
+    .section-tint { background: color-mix(in srgb, var(--blue) 5%, var(--paper)); }
+    .section-head { max-width: 650px; margin-bottom: 36px; }
+    .kicker { margin: 0 0 9px; color: var(--blue); font-size: .76rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .section h2 { margin: 0; font: 700 clamp(2rem, 4vw, 3.2rem)/1.08 var(--font-display); letter-spacing: 0; }
+    .section-intro { margin: 13px 0 0; color: var(--muted); }
+
+    /* Tentang */
+    .about-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 48px; align-items: start; }
+    .about-note { padding: 23px; border-left: 4px solid var(--pink); background: var(--surface); }
+    .about-note strong { display: block; font: 700 1.35rem var(--font-display); }
+    .about-note span { color: var(--muted); font-size: .9rem; }
+    .about-copy { margin: 0; color: var(--muted); font-size: 1.08rem; }
+    .about-copy strong { color: var(--ink); }
+
+    /* Skill */
+    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .skill-group { padding: 22px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); }
+    .skill-group h3 { margin: 0 0 15px; font: 700 1.1rem var(--font-display); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { padding: 6px 10px; border-radius: 4px; background: color-mix(in srgb, var(--blue) 9%, var(--surface)); color: var(--blue); font-size: .83rem; font-weight: 600; }
+    [data-theme="dark"] .tag { color: #a9bcff; }
+    .skill-level { display: flex; justify-content: space-between; gap: 12px; margin: 14px 0 7px; color: var(--muted); font-size: .84rem; }
+    .skill-meter { height: 7px; overflow: hidden; border-radius: 10px; background: var(--line); }
+    .skill-meter span { display: block; width: 62%; height: 100%; border-radius: inherit; background: var(--pink); }
+    .language-meter span { width: 28%; background: var(--blue); }
+
+    /* Proyek */
+    .project-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .filter-button { padding: 8px 13px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--muted); cursor: pointer; font-size: .88rem; font-weight: 600; }
+    .filter-button[aria-pressed="true"] { border-color: var(--blue); background: var(--blue); color: #fff; }
+    .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .project-card { min-height: 185px; padding: 22px; border: 1px dashed color-mix(in srgb, var(--blue) 48%, var(--line)); border-radius: 7px; background: var(--surface); }
+    .project-card[hidden] { display: none; }
+    .project-category { color: var(--pink); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .project-card h3 { margin: 12px 0 7px; font: 700 1.2rem var(--font-display); }
+    .project-card p { margin: 0; color: var(--muted); font-size: .9rem; }
+
+    /* Pengalaman dan pendidikan */
+    .timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+    .timeline-column h3 { margin: 0 0 18px; font: 700 1.35rem var(--font-display); }
+    .timeline-item { position: relative; padding: 0 0 24px 23px; border-left: 2px solid var(--line); }
+    .timeline-item::before { content: ""; position: absolute; top: 6px; left: -6px; width: 10px; height: 10px; border-radius: 50%; background: var(--pink); }
+    .timeline-item h4 { margin: 0; font-size: 1rem; }
+    .timeline-item p { margin: 4px 0 0; color: var(--muted); font-size: .9rem; }
+    .timeline-date { color: var(--blue); font-size: .81rem; font-weight: 700; }
+
+    /* Kontak */
+    .contact-section { background: var(--blue); color: #fff; }
+    .contact-section .kicker { color: var(--yellow); }
+    .contact-section .section-intro { color: #e5eaff; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 27px; }
+    .contact-link { min-height: 46px; display: inline-flex; align-items: center; padding: 9px 15px; border: 1px solid #ffffff80; border-radius: 5px; color: #fff; text-decoration: none; font-weight: 600; overflow-wrap: anywhere; }
+    .contact-link:hover { background: #ffffff18; }
+    footer { padding-block: 20px; background: var(--blue-deep); color: #dce5ff; font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 12px; }
+
+    /* Animasi masuk */
+    .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .55s ease, transform .55s ease; }
+    .js .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 760px) {
+      .nav { min-height: 62px; }
+      .nav-links { gap: 12px; overflow-x: auto; }
+      .nav-links a { white-space: nowrap; font-size: .78rem; }
+      .hero { min-height: unset; }
+      .hero-inner { grid-template-columns: 1fr; gap: 30px; padding-block: 55px 62px; }
+      .hero-copy { order: 2; }
+      .portrait-wrap { order: 1; width: min(63vw, 290px); }
+      .hero h1 { font-size: clamp(3rem, 12vw, 5rem); }
+      .section { padding-block: 68px; }
+      .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .skill-grid { grid-template-columns: repeat(2, 1fr); }
+      .project-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: min(var(--page-width), calc(100% - 30px)); }
+      .nav { gap: 10px; }
+      .brand { font-size: .9rem; }
+      .brand-mark { width: 27px; }
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: .72rem; }
+      .theme-toggle { width: 36px; height: 36px; flex-basis: 36px; }
+      .hero-inner { padding-block: 39px 48px; }
+      .portrait-wrap { width: min(68vw, 250px); }
+      .hero h1 { font-size: clamp(2.8rem, 15vw, 4rem); }
+      .hero-tagline { min-height: 4.7em; font-size: 1rem; }
+      .skill-grid, .project-grid, .timeline { grid-template-columns: 1fr; }
+      .skill-group { padding: 19px; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Mutia Azahra, ke beranda"><span class="brand-mark" aria-hidden="true">M</span> Mutia Azahra</a>
+      <div class="nav-links"><a href="#tentang">Tentang</a><a href="#skill">Skill</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#kontak">Kontak</a></div>
+      <button class="theme-toggle" type="button" aria-label="Aktifkan tema gelap" aria-pressed="false" title="Ganti tema">☾</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Mahasiswa Bisnis Digital · Kuningan</p>
+          <h1 id="hero-title">Halo, aku <span>Muti.</span></h1>
+          <p class="hero-tagline"><span class="typed-text" aria-hidden="true"></span><span class="typing-cursor" aria-hidden="true"></span><span class="visually-hidden">Mahasiswa Bisnis Digital yang fokus pada digital marketing &amp; analisis data</span></p>
+          <div class="hero-meta" aria-label="Informasi singkat"><span class="hero-chip">Semester 3</span><span class="hero-chip">Universitas Kuningan</span><span class="hero-chip">Angkatan 2025</span></div>
+          <div class="hero-actions"><a class="button button-light" href="#kontak">Mari terhubung <span aria-hidden="true">↗</span></a><a class="button button-ghost" href="cv.pdf" download>Unduh CV <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="portrait-wrap">
+          <img class="portrait" src="assets/foto-profil.jpg" alt="Foto Mutia Azahra" onerror="this.hidden=true; this.nextElementSibling.style.display='grid'">
+          <div class="portrait-fallback" aria-hidden="true">MA</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tentang" aria-labelledby="about-title">
+      <div class="wrap about-grid reveal">
+        <div class="section-head"><p class="kicker">Sedikit tentangku</p><h2 id="about-title">Belajar, bertumbuh, lalu berbagi.</h2></div>
+        <div><div class="about-note"><strong>Digital-minded, people-focused.</strong><span>Bisnis Digital · Universitas Kuningan</span></div><p class="about-copy">Saya mahasiswa <strong>Bisnis Digital semester 3</strong> yang sedang merangkai rasa ingin tahu tentang digital marketing dan analisis data menjadi bekal masa depan. Di Himpunan Mahasiswa Bisnis Digital, saya belajar tumbuh bersama tim, mengelola waktu, dan ikut berkontribusi. Saya percaya ide terbaik lahir dari kolaborasi yang terbuka, proses yang konsisten, dan keberanian untuk terus mencoba.</p></div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="skill" aria-labelledby="skill-title">
+      <div class="wrap reveal">
+        <div class="section-head"><p class="kicker">Bekal yang terus diasah</p><h2 id="skill-title">Skill &amp; tools</h2></div>
+        <div class="skill-grid">
+          <article class="skill-group"><h3>Hard skill</h3><div class="tag-list"><span class="tag">Canva</span><span class="tag">Microsoft Word</span><span class="tag">Microsoft Excel</span><span class="tag">PowerPoint</span></div><div class="skill-level"><span>Editing &amp; produktivitas</span><strong>Menengah</strong></div><div class="skill-meter" role="img" aria-label="Level menengah"><span></span></div></article>
+          <article class="skill-group"><h3>Tools</h3><div class="tag-list"><span class="tag">Word</span><span class="tag">Excel</span><span class="tag">PowerPoint</span><span class="tag">Canva</span></div></article>
+          <article class="skill-group"><h3>Soft skill</h3><div class="tag-list"><span class="tag">Manajemen waktu</span><span class="tag">Teamwork</span></div></article>
+          <article class="skill-group"><h3>Bahasa</h3><div class="skill-level"><span>Bahasa Inggris</span><strong>A2</strong></div><div class="skill-meter language-meter" role="img" aria-label="Bahasa Inggris level A2"><span></span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proyek" aria-labelledby="project-title">
+      <div class="wrap reveal">
+        <div class="section-head"><p class="kicker">Ruang untuk karya</p><h2 id="project-title">Proyek pilihan</h2><p class="section-intro">Tambahkan proyek yang ingin kamu ceritakan. Kartu bertanda ISI DI SINI adalah placeholder, bukan proyek yang sudah dikerjakan.</p></div>
+        <div class="project-filters" role="group" aria-label="Filter proyek"><button class="filter-button" type="button" data-filter="all" aria-pressed="true">Semua</button><button class="filter-button" type="button" data-filter="marketing" aria-pressed="false">Marketing</button><button class="filter-button" type="button" data-filter="data" aria-pressed="false">Analisis data</button><button class="filter-button" type="button" data-filter="desain" aria-pressed="false">Desain</button></div>
+        <div class="project-grid" aria-live="polite">
+          <article class="project-card" data-category="marketing"><span class="project-category">Marketing</span><h3>ISI DI SINI</h3><p>Ganti dengan nama dan ringkasan proyek digital marketing.</p></article>
+          <article class="project-card" data-category="data"><span class="project-category">Analisis data</span><h3>ISI DI SINI</h3><p>Ganti dengan nama dan ringkasan proyek analisis data.</p></article>
+          <article class="project-card" data-category="desain"><span class="project-category">Desain</span><h3>ISI DI SINI</h3><p>Ganti dengan nama dan ringkasan karya desain atau Canva.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="pengalaman" aria-labelledby="experience-title">
+      <div class="wrap reveal">
+        <div class="section-head"><p class="kicker">Perjalanan</p><h2 id="experience-title">Pengalaman &amp; pendidikan</h2></div>
+        <div class="timeline">
+          <div class="timeline-column"><h3>Pengalaman</h3><article class="timeline-item"><span class="timeline-date">2025</span><h4>Anggota Himpunan Mahasiswa</h4><p>Himpunan Mahasiswa Bisnis Digital</p></article></div>
+          <div class="timeline-column"><h3>Pendidikan</h3><article class="timeline-item"><span class="timeline-date">2025–2029</span><h4>Universitas Kuningan</h4><p>Bisnis Digital · IPK 3.81 · Himpunan Mahasiswa Bisnis Digital</p></article><article class="timeline-item"><h4>SMA Negeri 1 Ciwaru</h4></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="kontak" aria-labelledby="contact-title">
+      <div class="wrap reveal">
+        <div class="section-head"><p class="kicker">Punya ide atau ingin berkenalan?</p><h2 id="contact-title">Yuk, ngobrol.</h2><p class="section-intro">Terbuka untuk terhubung, bertukar ide, dan belajar bersama.</p></div>
+        <div class="contact-links"><a class="contact-link" href="mailto:imzjra@email.com">imzjra@email.com</a><a class="contact-link" href="https://github.com/settings/security" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="contact-link" href="https://www.instagram.com/zasirius?avpt=MTFqbmJhYjQ5a2Fxdw==" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Mutia Azahra</span><span>Dibuat dengan rasa ingin tahu di Kuningan.</span></div></footer>
+
+  <script>
+    document.documentElement.classList.add('js');
+
+    // Tema terang/gelap
+    const themeButton = document.querySelector('.theme-toggle');
+    const savedTheme = localStorage.getItem('mutia-theme');
+    if (savedTheme === 'dark') document.documentElement.dataset.theme = 'dark';
+    const updateThemeButton = () => {
+      const isDark = document.documentElement.dataset.theme === 'dark';
+      themeButton.textContent = isDark ? '☀' : '☾';
+      themeButton.setAttribute('aria-pressed', String(isDark));
+      themeButton.setAttribute('aria-label', isDark ? 'Aktifkan tema terang' : 'Aktifkan tema gelap');
+    };
+    updateThemeButton();
+    themeButton.addEventListener('click', () => {
+      const isDark = document.documentElement.dataset.theme !== 'dark';
+      document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+      localStorage.setItem('mutia-theme', isDark ? 'dark' : 'light');
+      updateThemeButton();
+    });
+
+    // Efek ketik yang menghormati preferensi reduced motion
+    const tagline = 'Mahasiswa Bisnis Digital yang fokus pada digital marketing & analisis data';
+    const typedText = document.querySelector('.typed-text');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      typedText.textContent = tagline;
+      document.querySelector('.typing-cursor').hidden = true;
+    } else {
+      let character = 0;
+      const typeNext = () => {
+        typedText.textContent = tagline.slice(0, character++);
+        if (character <= tagline.length) window.setTimeout(typeNext, 34);
+      };
+      typeNext();
+    }
+
+    // Filter proyek placeholder
+    document.querySelectorAll('.filter-button').forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        document.querySelectorAll('.filter-button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        document.querySelectorAll('.project-card').forEach(card => {
+          card.hidden = filter !== 'all' && card.dataset.category !== filter;
+        });
+      });
+    });
+
+    // Reveal saat masuk viewport
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(section => revealObserver.observe(section));
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
